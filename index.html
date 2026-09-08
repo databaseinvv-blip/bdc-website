@@ -454,7 +454,7 @@
   }
   .sectors-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
   }
   .sector-card {
@@ -515,6 +515,19 @@
     font-size: 14px;
     color: rgba(255, 255, 255, 0.75);
     line-height: 1.5;
+  }
+  .sectors-note {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--gray-100);
+    font-size: 16px;
+    color: var(--gray-700);
+    line-height: 1.65;
+    max-width: 80ch;
+  }
+  .sectors-note strong {
+    color: var(--black);
+    font-weight: 600;
   }
 
   /* FEATURED THESIS ========================================= */
@@ -1415,6 +1428,7 @@
     .careers-grid {
       grid-template-columns: 1fr;
     }
+    .sectors-grid { grid-template-columns: repeat(2, 1fr); }
     .team-grid.partners { grid-template-columns: repeat(2, 1fr); }
     .cta-actions { justify-content: flex-start; }
     .portfolio-note-cta,
@@ -1424,6 +1438,7 @@
   }
   @media (max-width: 640px) {
     .stats-grid { grid-template-columns: 1fr; }
+    .sectors-grid { grid-template-columns: 1fr; }
     .stat:nth-child(odd) { border-right: none; }
     .team-grid.advisors,
     .team-grid.partners { grid-template-columns: 1fr; }
@@ -1555,48 +1570,67 @@
         <h2>Where we deploy capital.</h2>
       </div>
       <div class="lede">
-        Our investment focus mirrors the development priorities of the Sarawak Development Strategy 2030 - concentrated on the sectors with the deepest structural tailwinds.
+        The Post COVID-19 Development Strategy 2030 (PCDS 2030) anchors Sarawak's next decade on six economic sectors, supported by seven enablers. These are the engines behind the state's target of RM282 billion by 2030, and the map for where we deploy capital.
       </div>
     </div>
 
     <div class="sectors-grid">
+      <!-- SECTOR IMAGES - four cards reuse the existing photos as interim art.
+           Two still need a photo; drop these files into /images and swap in the
+           commented-out <img> line on the Tourism and Forestry cards below:
+             images/sector-tourism.jpg
+             images/sector-forestry.jpg -->
       <div class="sector-card">
-        <!-- SECTOR IMAGE 01 (Infrastructure) - swap SVG below with: <img src="images/sector-infrastructure.jpg" alt="Infrastructure" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;"> -->
-        <img src="images/sector-infrastructure.jpg" alt="Aerial view of multi-level highway infrastructure">
+        <img src="images/sector-digital.jpg" alt="Rows of server racks in a modern high-technology facility">
         <div class="sector-card-content">
           <div class="num">01</div>
-          <h3>Infrastructure</h3>
-          <p>Roads, bridges, water, and built environment.</p>
+          <h3>Manufacturing</h3>
+          <p>High-value downstream processing - targeted at 30% of state GDP and RM10 billion in annual private capital spending.</p>
         </div>
       </div>
       <div class="sector-card">
-        <!-- SECTOR IMAGE 02 (Renewable Energy) - swap SVG below with: <img src="images/sector-renewable.jpg" alt="Renewable Energy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;"> -->
-        <img src="images/sector-renewable.jpg" alt="Solar panels representing renewable energy generation">
+        <img src="images/sector-renewable.jpg" alt="Solar panels across open land under a bright sky">
         <div class="sector-card-content">
           <div class="num">02</div>
-          <h3>Renewable Energy</h3>
-          <p>Hydropower, solar, and energy storage systems.</p>
+          <h3>Commercial Agriculture</h3>
+          <p>Modern farming and food processing at scale, with PCDS targeting more than RM2 billion in net food exports.</p>
         </div>
       </div>
       <div class="sector-card">
-        <!-- SECTOR IMAGE 03 (Digital Infrastructure) - swap SVG below with: <img src="images/sector-digital.jpg" alt="Digital Infrastructure" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;"> -->
-        <img src="images/sector-digital.jpg" alt="Data center aisle representing digital infrastructure">
+        <img src="images/sector-tourism.jpg" alt="Sarawak rainforest and river landscape">
         <div class="sector-card-content">
           <div class="num">03</div>
-          <h3>Digital Infrastructure</h3>
-          <p>Data centres, smart city systems, connectivity.</p>
+          <h3>Tourism</h3>
+          <p>Eco-tourism and business events, targeted to lift the sector to 11% of state GDP by 2030.</p>
         </div>
       </div>
       <div class="sector-card">
-        <!-- SECTOR IMAGE 04 (Listed Equity) - swap SVG below with: <img src="images/sector-equity.jpg" alt="Listed Equity" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;"> -->
-        <img src="images/sector-equity.jpg" alt="Financial trading screens representing listed equity">
+        <img src="images/sector-forestry.jpg" alt="Tropical forest canopy in Sarawak"> 
         <div class="sector-card-content">
           <div class="num">04</div>
-          <h3>Listed Equity</h3>
-          <p>Public-market structured opportunities.</p>
+          <h3>Forestry</h3>
+          <p>Certified sustainable timber and downstream wood products, targeting RM8 billion in annual export value by 2030.</p>
+        </div>
+      </div>
+      <div class="sector-card">
+        <img src="images/sector-equity.jpg" alt="Financial market screens showing price charts">
+        <div class="sector-card-content">
+          <div class="num">05</div>
+          <h3>Mining</h3>
+          <p>Silica sand, rare earth elements, and kaolin for downstream processing - RM5 billion of additional annual GDP.</p>
+        </div>
+      </div>
+      <div class="sector-card">
+        <img src="images/sector-infrastructure.jpg" alt="Aerial view of a dense urban district with housing, roads, and parks">
+        <div class="sector-card-content">
+          <div class="num">06</div>
+          <h3>Social Services</h3>
+          <p>Housing, healthcare, and living standards - PCDS targets around 75% home ownership and 20,000 households lifted from poverty.</p>
         </div>
       </div>
     </div>
+
+    <p class="sectors-note"><strong>How we participate.</strong> BDC deploys into these sectors principally through the PCDS enablers that serve them - basic infrastructure and utilities, renewable energy, and digital infrastructure - alongside structured public-market equity in the companies building them out.</p>
   </div>
 </section>
 
@@ -1823,15 +1857,15 @@
       <a href="market-view.html" class="insight-card" style="text-decoration:none; color:inherit;">
         <div class="insight-image">
           <!-- INSIGHT IMAGE 03 (Market View) - swap SVG below with: <img src="images/news-market-view.jpg" alt="Market view" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;"> -->
-          <img src="images/sarawak-2030-blueprint.jpg" alt="Reading SDS 2030">
+          <img src="images/sarawak-2030-blueprint.jpg" alt="Reading PCDS 2030">
         </div>
         <div class="insight-meta">
           <span class="tag">Market View</span>
           <span class="dot"></span>
           <span>Apr 2026</span>
         </div>
-        <h3>Reading SDS 2030: investor implications of Sarawak's development blueprint.</h3>
-        <p>Translating policy targets into investable themes across the Sarawak Development Strategy 2030 framework.</p>
+        <h3>Reading PCDS 2030: investor implications of Sarawak's development blueprint.</h3>
+        <p>Translating policy targets into investable themes across the Post COVID-19 Development Strategy 2030 framework.</p>
       </a>
     </div>
   </div>
